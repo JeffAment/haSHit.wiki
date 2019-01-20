@@ -1,0 +1,1 @@
+Install Boost and OpenSSL via your package manager.  Then you should be able to clone and build.
